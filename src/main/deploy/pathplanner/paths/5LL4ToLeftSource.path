@@ -1,0 +1,66 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.92478679416481,
+        "y": 5.334
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.3089973204805996,
+        "y": 5.795842105263157
+      },
+      "isLocked": true,
+      "linkedName": "FrontAwayLeft"
+    },
+    {
+      "anchor": {
+        "x": 1.5816025641025637,
+        "y": 7.492692307692307
+      },
+      "prevControl": {
+        "x": 1.937605853576248,
+        "y": 7.078958755060728
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "LeftSource"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Reef To CS",
+      "waypointRelativePos": 0,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "ReefToCoralStation"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -55.097504384075286
+  },
+  "reversed": false,
+  "folder": "ReefToLeftSource",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -59.99999999999999
+  },
+  "useDefaultConstraints": true
+}

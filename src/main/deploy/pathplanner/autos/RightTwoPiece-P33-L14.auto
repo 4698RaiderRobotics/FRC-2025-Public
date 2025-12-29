@@ -1,0 +1,55 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "RightTo3LeftL1"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "PlaceOnReefL1"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "3LToRightSource"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "CoralStationPickup"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "RightSideSourceTo3RL4"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "PlaceOnReefL4"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "AutoEndAtReef"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": false,
+  "folder": "RightSideStart",
+  "choreoAuto": false
+}

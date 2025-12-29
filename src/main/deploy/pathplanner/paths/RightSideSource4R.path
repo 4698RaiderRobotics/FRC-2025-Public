@@ -1,0 +1,66 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 1.1419520547945206,
+        "y": 0.44888698630137014
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.038821217310087,
+        "y": 1.600059347758405
+      },
+      "isLocked": true,
+      "linkedName": "RightSource"
+    },
+    {
+      "anchor": {
+        "x": 3.0734,
+        "y": 3.8608000000000002
+      },
+      "prevControl": {
+        "x": 2.0734,
+        "y": 3.8608000000000002
+      },
+      "nextControl": null,
+      "isLocked": true,
+      "linkedName": "FrontCenterRight"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Leave CS to L3",
+      "waypointRelativePos": 0,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "LeaveCoralStationToL3"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": "RightSideSource",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 53.392925187392535
+  },
+  "useDefaultConstraints": true
+}

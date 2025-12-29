@@ -1,0 +1,73 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "LeftTo5"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "PlaceOnReefRightL4"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "5LL4ToLeftSource"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "IntakeFromSource"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "LeftSideSourceTo5RL3"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "PlaceOnReefLeftL4"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "5LL4ToLeftSource"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "IntakeFromSource"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "LeftSideSourceTo5RL3"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "PlaceOnReefRightL1"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": false,
+  "folder": "LeftSideStart",
+  "choreoAuto": false
+}

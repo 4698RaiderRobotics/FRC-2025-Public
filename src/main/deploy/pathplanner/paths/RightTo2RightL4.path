@@ -1,0 +1,66 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 6.8795230263157885,
+        "y": 1.359786184210526
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 5.898108552631578,
+        "y": 2.0044407894736826
+      },
+      "isLocked": false,
+      "linkedName": "RightStart"
+    },
+    {
+      "anchor": {
+        "x": 4.938605489496434,
+        "y": 2.90539290462528
+      },
+      "prevControl": {
+        "x": 5.579298338455766,
+        "y": 1.6577169325289927
+      },
+      "nextControl": null,
+      "isLocked": true,
+      "linkedName": "BackProcessorRightL4"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Prepare For L4",
+      "waypointRelativePos": 0.0,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "PrepareToPlaceOnReefL4"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0.0,
+    "rotation": 119.99999999999999
+  },
+  "reversed": false,
+  "folder": "RightStart",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 126.96428928946516
+  },
+  "useDefaultConstraints": true
+}
